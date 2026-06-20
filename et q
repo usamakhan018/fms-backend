@@ -1,0 +1,271 @@
+[33mcommit 57919f41b911c7a87e76968498b1172af1ad93aa[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Tue Jun 10 05:24:33 2025 +0500
+
+    things and work
+
+[33mcommit 680874811e4194da78b8e44f924ac5b00dc1f775[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Mon Jun 9 17:48:19 2025 +0500
+
+    before the room dispatches
+
+[33mcommit 1f5bc57a4c2688ecddcc4939cf9ae75aea41dbe7[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Mon Jun 9 16:56:14 2025 +0500
+
+    the template and imports backend and now heading for frontend
+
+[33mcommit 6620a0a93eb7d70537c4e8e787eb343dff1cce74[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Sun Jun 8 18:48:33 2025 +0500
+
+    booking export
+
+[33mcommit 3a74234ec5379d72e897656ec564894e79e13197[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Sun Jun 8 11:34:55 2025 +0500
+
+    with room type
+
+[33mcommit 71a3ae3447d96c1a018de60680583c7d3c657997[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Sun Jun 8 11:32:25 2025 +0500
+
+    maintainer stats
+
+[33mcommit 8589213b7643d2d228bd2989d98b125e6bb62b69[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Sun Jun 8 11:15:13 2025 +0500
+
+    maintenance work
+
+[33mcommit b3dbc18badd58b1766b778a17e4b153832bceb2a[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Sun Jun 8 09:28:20 2025 +0500
+
+    api for mobile app optimized
+
+[33mcommit f6f84bb6697cf47e27abf4ac6bdd64f6d8f6b09d[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Sun Jun 8 09:12:52 2025 +0500
+
+    index added again
+
+[33mcommit cb7cecab9fe88d30fd22304d394a651506a00f16[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Sun Jun 8 09:01:18 2025 +0500
+
+    pagination thing
+
+[33mcommit 8eaf87fecc785b78dffef9c80af295eb73fcf601[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Sat Jun 7 22:28:05 2025 +0500
+
+    release
+
+[33mcommit 6cf339cb0ee61de9b804cc8bb340d1dedeece9a5[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Sat Jun 7 22:20:38 2025 +0500
+
+    final version
+
+[33mcommit 3e0eb341a8e471b31ba1402aeed7dc9ef70858a3[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Fri Jun 6 19:50:04 2025 +0500
+
+    maybe ready for release
+
+[33mcommit ba0a7cd85fe5a8ead7c0c3c79287f2ee14df7622[m
+Merge: 2511a8d cb74047
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Fri Jun 6 08:07:46 2025 +0500
+
+    Merge branch 'main' of https://github.com/usamakhan018/hotel-backend
+
+[33mcommit cb740472da66d7806cd88fdc21437c33e607d528[m
+Author: usamakhan018 <ukpreshan@gmail.com>
+Date:   Fri Jun 6 07:05:40 2025 -0700
+
+    today requests and checkins and analytics
+
+[33mcommit 2511a8d51176669c66b76d6a624d1f0b0ac8f9a3[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Fri Jun 6 08:07:36 2025 +0500
+
+    things from laptop
+
+[33mcommit 8c1dca3fbc4a7d8eb92fd2546b912bae6c1afa31[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Thu Jun 5 06:31:05 2025 +0500
+
+    problem
+
+[33mcommit 307306aad526673e56b24c651dbe826c2e2d64f5[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Thu Jun 5 06:26:43 2025 +0500
+
+    numbers thing
+
+[33mcommit 71f72317e0884cf062978959b782018f7abab470[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Wed Jun 4 13:13:49 2025 +0500
+
+    filters
+
+[33mcommit bb45f80ba5b9f3d7a1dc06292245d398b9c5a512[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Tue Jun 3 23:36:59 2025 +0500
+
+    stats and notes
+
+[33mcommit e992c3bd6d45fedf8b820d973d167c973299367b[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Tue Jun 3 18:54:26 2025 +0500
+
+    started logic
+
+[33mcommit 98075e549fc32ff6855c971fcfa3c997f57ee585[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Tue Jun 3 18:19:41 2025 +0500
+
+    show api
+
+[33mcommit 94e5b7f9e49ea5672ae97f3e82dbf04720daba69[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Tue Jun 3 10:09:13 2025 +0500
+
+    other things
+
+[33mcommit 70cbe02d7bb73e74a36d09e4c5ff68fee7eadb78[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Tue Jun 3 06:34:58 2025 +0500
+
+    things updated
+
+[33mcommit 8df0d6f0aae3bcf4d5d34e2481e04124f0e7dfb1[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Tue Jun 3 00:13:06 2025 +0500
+
+    resoure image
+
+[33mcommit bf8057a42da1bfd53dad55daae3a67fc6a611989[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Tue Jun 3 00:05:02 2025 +0500
+
+    A lot of updates
+
+[33mcommit b9e9fa005a5dce419a40df5312a68cb8026d29ec[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Tue May 27 11:39:51 2025 +0500
+
+    the notificationa and a lot of other refactors
+
+[33mcommit 494070832031cc73b799d46ed8196e13a31ea9c7[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Sun May 25 09:40:34 2025 +0500
+
+    things and a lot of things
+
+[33mcommit 8909a5ec6ae221c1fb85017eff7da196236b65ac[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Fri May 23 13:49:27 2025 +0500
+
+    sidebar things and other stuff.
+
+[33mcommit 01a5e8142c212fc90961b5d9b98880054246df22[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Mon May 19 12:08:10 2025 +0500
+
+    public folder issue
+
+[33mcommit 1af28e6a63286807ea8d3fe4dba489a3c97db7de[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Mon May 19 11:48:28 2025 +0500
+
+    latest changes
+
+[33mcommit 131a0f57f1619fa58d234d67d12d73a05ff2eb57[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Sun Apr 27 13:35:49 2025 +0500
+
+    a lot of changes
+
+[33mcommit 0252fd8495a0a55799f101bc2fb9485aee68d335[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Sat Apr 26 07:14:50 2025 +0500
+
+    work
+
+[33mcommit 1fc8a1becefe08bc5ce30f128b1be34609af5701[m
+Merge: 046c909 579d23a
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Sat Apr 12 21:41:48 2025 +0500
+
+    Merge branch 'main' of https://github.com/usamakhan018/hotel-backend
+
+[33mcommit 046c909c967492b4e2ad8ce077e7730ee2a0a965[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Sat Apr 12 21:35:17 2025 +0500
+
+    commit
+
+[33mcommit 579d23ac2a91e7935a0cd1e8fd5f874b56a3d4e4[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Thu Mar 20 15:16:49 2025 +0400
+
+    commit
+
+[33mcommit 515b5573724e7d911044906debace5b913a87a4b[m
+Merge: 029cbf9 adfd4bf
+Author: Mohammed Helmy <75185252+mohammedhelmy84@users.noreply.github.com>
+Date:   Fri Mar 14 00:02:08 2025 +0200
+
+    Merge pull request #2 from usamakhan018/feature/first-work
+    
+    final_db
+
+[33mcommit adfd4bf4bf8c02579495fcd66f481df4870392d4[m[33m ([m[1;31morigin/feature/first-work[m[33m)[m
+Author: mohammed_helmy <egyman930@gmail.com>
+Date:   Fri Mar 14 00:00:19 2025 +0200
+
+    final_db
+
+[33mcommit 029cbf90765e51ab7d5bb9c7f08756b9090dd6f3[m
+Merge: 22b15b0 da50bc2
+Author: Mohammed Helmy <75185252+mohammedhelmy84@users.noreply.github.com>
+Date:   Thu Mar 13 20:46:48 2025 +0200
+
+    Merge pull request #1 from usamakhan018/feature/first-work
+    
+    today_task
+
+[33mcommit da50bc2aeecc000902d116a414aed9861462d0c3[m
+Author: mohammed_helmy <egyman930@gmail.com>
+Date:   Thu Mar 13 00:26:59 2025 +0200
+
+    today_task
+
+[33mcommit 22b15b0e95bf1e0c9e80b2ef4eaad6db3e21cac9[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Wed Mar 12 14:09:13 2025 +0500
+
+    removed files
+
+[33mcommit f55e32eb3fe308ac230e423471ff6159dc08e927[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Sun Mar 9 23:48:38 2025 +0400
+
+    things
+
+[33mcommit 24f0b84cbb0e869ef0a974d7d7cd87e431b485c0[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Sun Mar 9 02:15:08 2025 +0400
+
+    room types
+
+[33mcommit 02503c9c32e181f4fe7ebf75fd962d0d351a74b7[m
+Author: Muhammad Usama <ukpreshan@gmail.com>
+Date:   Sun Mar 9 00:35:26 2025 +0400
+
+    first commit
